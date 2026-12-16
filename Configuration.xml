@@ -264,6 +264,10 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Subsystem>Продажи</Subsystem>
+			<Subsystem>Настройки</Subsystem>
+			<CommonPicture>Рублик</CommonPicture>
+			<CommonPicture>Настройки</CommonPicture>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
