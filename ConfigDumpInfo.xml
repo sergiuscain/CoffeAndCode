@@ -21,7 +21,7 @@
 			<Metadata name="Document.ПоступлениеТоваров.Attribute.Контрагент" id="9e0c1be9-53fc-46b0-a9d5-7e4a23e9133c"/>
 			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары.Attribute.Сумма" id="a869471b-fd80-4f89-a4b3-48fd0afed576"/>
 		</Metadata>
-		<Metadata name="Document.ПродажаТоваров" id="76f2a617-05d2-4754-bacd-bd29bde90718" configVersion="5ccab04a057b6349903001eaf4d4e3e200000000">
+		<Metadata name="Document.ПродажаТоваров" id="76f2a617-05d2-4754-bacd-bd29bde90718" configVersion="dfabab8de9838048bf6cf56d43479bf800000000">
 			<Metadata name="Document.ПродажаТоваров.TabularSection.Товары.Attribute.Сумма" id="13b8da96-c381-45b8-b43a-485b83c96d09"/>
 			<Metadata name="Document.ПродажаТоваров.TabularSection.Товары" id="25773116-b93a-4d80-8eaf-aa1d4f3c6089"/>
 			<Metadata name="Document.ПродажаТоваров.TabularSection.Товары.Attribute.Цена" id="32a2cd3a-d6ad-44ad-845a-6aecadd4fe7e"/>
@@ -30,6 +30,8 @@
 			<Metadata name="Document.ПродажаТоваров.Attribute.Комментарий" id="b27a8435-0325-4739-994c-ba0b7e923928"/>
 			<Metadata name="Document.ПродажаТоваров.Attribute.Контрагент" id="f8bfb71a-78c2-4cd3-8b23-64e4d5842423"/>
 		</Metadata>
+		<Metadata name="Document.ПродажаТоваров.Form.ФормаДокумента" id="f62ae4a9-7140-4b4c-81ff-d29b22b1800e" configVersion="9c5df799839f94449c0cbab8e10b3c1c00000000"/>
+		<Metadata name="Document.ПродажаТоваров.Form.ФормаДокумента.Form" id="f62ae4a9-7140-4b4c-81ff-d29b22b1800e.0" configVersion="f306c8b5cafccb438462fa255858773800000000"/>
 		<Metadata name="Enum.ВидыНоменклатуры" id="42aea0fb-b31d-4b93-bd5b-451a04603072" configVersion="8791024febb4eb44b7ae35ac3410562900000000">
 			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Услуга" id="975e21a1-7054-471e-91c9-43382e89af33"/>
 			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Товар" id="9c14393a-4d7d-44c4-b184-0069f18f9f12"/>
