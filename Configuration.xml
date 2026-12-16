@@ -271,6 +271,8 @@
 			<CommonModule>Продажи</CommonModule>
 			<Catalog>Номенклатура</Catalog>
 			<Catalog>Контрагенты</Catalog>
+			<Document>ПоступлениеТоваров</Document>
+			<Document>ПродажаТоваров</Document>
 			<Enum>ВидыНоменклатуры</Enum>
 		</ChildObjects>
 	</Configuration>
