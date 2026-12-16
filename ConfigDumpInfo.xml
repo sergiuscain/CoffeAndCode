@@ -1,18 +1,23 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
 	<ConfigVersions>
+		<Metadata name="Catalog.Контрагенты" id="dbe993f8-64ca-455b-ba14-3f90485de120" configVersion="c96838bbf78cc3429b0ccd12fbcd2c2e00000000"/>
+		<Metadata name="Catalog.Номенклатура" id="81b235c6-b145-4e27-97f4-edab1e26d35a" configVersion="f25551203f1268479244b4ddcf35504a00000000">
+			<Metadata name="Catalog.Номенклатура.Attribute.Цена" id="4c5d2e58-4108-4dbe-89ab-c38c289631e0"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.ВидНоменклатуры" id="f764a224-a0c7-485c-8072-aee02f10f23c"/>
+		</Metadata>
 		<Metadata name="CommonModule.Продажи" id="49528223-25e0-47ac-9101-e0558b607845" configVersion="5d442f48dcf2f44d863cf949b17610e800000000"/>
 		<Metadata name="CommonPicture.Настройки" id="5559149b-0b7a-4a2a-b7a7-2cdc78bcf5e7" configVersion="14609db8a6e3f444ad8ceefbf84e988600000000"/>
 		<Metadata name="CommonPicture.Настройки.Picture" id="5559149b-0b7a-4a2a-b7a7-2cdc78bcf5e7.0" configVersion="90ce767c0847ea40b36f44ca2700ce4a00000000"/>
 		<Metadata name="CommonPicture.Рублик" id="7268f02e-620d-4a4a-991d-ed5f3fc6d12a" configVersion="702ead567062f444b7dcc5538959a3f800000000"/>
 		<Metadata name="CommonPicture.Рублик.Picture" id="7268f02e-620d-4a4a-991d-ed5f3fc6d12a.0" configVersion="fe252f662efdb54ab63de43497be0f8c00000000"/>
-		<Metadata name="Configuration.КофеИКод" id="5ecdf742-7045-4244-a6ca-8cd90a4c2bd2" configVersion="d452237070e176478e6c7ddd7cf67ad400000000"/>
+		<Metadata name="Configuration.КофеИКод" id="5ecdf742-7045-4244-a6ca-8cd90a4c2bd2" configVersion="4fbb05b5f7eb6243858175f1dd882a2b00000000"/>
 		<Metadata name="Enum.ВидыНоменклатуры" id="42aea0fb-b31d-4b93-bd5b-451a04603072" configVersion="8791024febb4eb44b7ae35ac3410562900000000">
 			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Услуга" id="975e21a1-7054-471e-91c9-43382e89af33"/>
 			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Товар" id="9c14393a-4d7d-44c4-b184-0069f18f9f12"/>
 		</Metadata>
 		<Metadata name="Language.Русский" id="1b4738d7-dd10-4266-b9c6-2ac3f5a90c10" configVersion="85e289d884928a49a2fe1d50cbcc645e00000000"/>
-		<Metadata name="Subsystem.Настройки" id="fa707ff2-8d40-4822-8915-c217499219ab" configVersion="861f5aa591611c48a1f4854f1668420000000000"/>
+		<Metadata name="Subsystem.Настройки" id="fa707ff2-8d40-4822-8915-c217499219ab" configVersion="53349a5ec620d041ad069f9dd0992b4a00000000"/>
 		<Metadata name="Subsystem.Продажи" id="3db6d50c-01c1-4191-b03d-eadba8dfb76f" configVersion="8d605e8043c16543aae27e5dae6aa03600000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>

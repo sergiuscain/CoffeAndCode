@@ -269,6 +269,8 @@
 			<CommonPicture>Рублик</CommonPicture>
 			<CommonPicture>Настройки</CommonPicture>
 			<CommonModule>Продажи</CommonModule>
+			<Catalog>Номенклатура</Catalog>
+			<Catalog>Контрагенты</Catalog>
 			<Enum>ВидыНоменклатуры</Enum>
 		</ChildObjects>
 	</Configuration>
