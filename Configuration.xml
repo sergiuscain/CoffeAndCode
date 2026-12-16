@@ -268,6 +268,8 @@
 			<Subsystem>Настройки</Subsystem>
 			<CommonPicture>Рублик</CommonPicture>
 			<CommonPicture>Настройки</CommonPicture>
+			<CommonModule>Продажи</CommonModule>
+			<Enum>ВидыНоменклатуры</Enum>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
